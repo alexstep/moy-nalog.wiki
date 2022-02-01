@@ -1,4 +1,5 @@
-
+# другие реализации
+ - [PHP бибилиотека для создания чеков](https://github.com/shoman4eg/moy-nalog)
 # Полезные ссылки 
  - [Официальная страница налоговой посвященная НПД](https://npd.nalog.ru/)
  - [Как самозанятому выдать чек](https://telegra.ph/Kak-samozanyatomu-vydat-chek-03-15)
