@@ -1,5 +1,6 @@
 # Другие реализации
- - [PHP бибилиотека для создания чеков](https://github.com/shoman4eg/moy-nalog)
+ - [Реализация на php](https://github.com/semivan/my-russian-tax/tree/main/src)
+ - [еще одна PHP бибилиотека для создания чеков](https://github.com/shoman4eg/moy-nalog)
 
 # Полезные ссылки 
  - [Официальная страница налоговой посвященная НПД](https://npd.nalog.ru/)
